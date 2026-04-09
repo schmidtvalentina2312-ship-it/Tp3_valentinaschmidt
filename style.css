@@ -1,0 +1,132 @@
+/* 1. Tipografía general */
+body {
+    font-family: Arial, Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e2f; /* fondo oscuro */
+    color: #f5f5f5; /* texto claro */
+}
+
+/* 2. Header */
+header {
+    background-color: #2c2c54;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 10px 0;
+}
+
+/* NAV con Flexbox */
+nav {
+    background-color: #40407a;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between; /* separa logo y menú */
+    align-items: center;
+}
+
+nav ul {
+    list-style: none; /* sin viñetas */
+    display: flex;
+    gap: 20px; /* separación entre links */
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none; /* sin subrayado */
+    color: #ffffff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffda79; /* cambio de color al pasar mouse */
+}
+
+/* 3. Layout general */
+main {
+    padding: 20px;
+}
+
+section, article, aside {
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #2c2c54;
+    border-radius: 10px;
+}
+
+/* Imágenes responsivas */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Footer */
+footer {
+    background-color: #2c2c54;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* 4. FORMULARIO */
+.form-box {
+    max-width: 400px;
+    margin: auto;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Botón */
+.form-box input[type="submit"] {
+    background-color: #ff793f;
+    color: white;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box input[type="submit"]:hover {
+    background-color: #ff5252;
+}
+
+/* 5. Clases reutilizables */
+.tarjeta {
+    background-color: #474787;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.boton {
+    background-color: #34ace0;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+.boton:hover {
+    background-color: #227093;
+}
+
+.destacado {
+    color: #ffda79;
+    font-weight: bold;
+}
